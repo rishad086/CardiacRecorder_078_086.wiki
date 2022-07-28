@@ -14,6 +14,8 @@
 
 - Created UI testing 
 
+- Created javadoc
+
 - Worked on README.md file
 
 - Contributed in implementing application design
