@@ -1,18 +1,52 @@
-# Alif Bhuiya
+# MD.Khairul Alam Bhuiyan
 
 - Contributed to the UI Design
 
-- Created UML Class Diagram
+- Created Record Activity
 
-Contributed in User Interface Mock up
+- Created vpAdapter Activity
 
-Created Story Board Sequence
+- Created RecordList Activity
 
-Created and worked on the Wiki pages
+- Created database-helper Activity
+
+- Created unit testing
+
+- Created UI testing 
+
+- Worked on README.md file
+
+- Contributed in implementing application design
+
+# Rishadul Bayesh
+
+- Created project on andriod studio
+
+- Created splash screen activity
+
+- Created history activity
+
+- Created measure activity
+
+- fixed some bugs 
+
+- created UML design 
+
+- created UI design 
+
+- Added storyboard
+
+- problem description added
+
+- Created and worked on the Wiki pages
+ 
+
+
+
 
 Created a To-do list
 
-Worked on README.md file
+
 
 Contributed in implementing application design
 
