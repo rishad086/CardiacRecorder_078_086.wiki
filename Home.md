@@ -15,4 +15,4 @@
 
 4.[Story Board Sequence](https://github.com/rishad086/CardiacRecorder_078_086/tree/main/storyboard)
 
-5.Work Distribution
+5.[Work Distribution](https://github.com/rishad086/CardiacRecorder_078_086/wiki/Work-Distribution)
