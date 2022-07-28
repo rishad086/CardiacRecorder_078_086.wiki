@@ -1,7 +1,7 @@
 # Welcome to the CardiacRecorder_078_086 wiki!
 
 ## Team Member:
-1.[MD.Alif Bhuiya (1807078)](https://github.com/alif-78)
+1.[MD.Khairul Alam Bhuiyan (1807078)](https://github.com/alif-78)
 
 2.[MD.Rishadul Bayesh (1807086)](https://github.com/rishad086)
 
