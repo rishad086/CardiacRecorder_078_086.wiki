@@ -2,11 +2,7 @@
 
 - Contributed to the UI Design
 
-- Created Record Activity
-
 - Created vpAdapter Activity
-
-- Created RecordList Activity
 
 - Created database-helper Activity
 
