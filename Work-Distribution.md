@@ -26,8 +26,6 @@
 
 - Created measure activity
 
-- fixed some bugs 
-
 - created UML design 
 
 - created UI design 
